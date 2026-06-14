@@ -1,0 +1,18 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
+.idea/
+
+# Common C64 cross-assembler / emulator build artifacts (none committed here,
+# but keep the repo clean if you assemble locally)
+*.o
+*.prg.bak
+*.d64
+*.d81
+*.g64
+*.tap
+*.lbl
+*.sym
