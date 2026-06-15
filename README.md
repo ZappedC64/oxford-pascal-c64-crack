@@ -24,8 +24,9 @@ than by filename, an ordinary file copy never reproduces it — so a copied disk
 loads garbage and crashes. (`LD` also redirects the NMI vector to an `RTI` so
 RUN/STOP-RESTORE can't break the load.)
 
-**2. The program (`PASCAL.SYS`) checks for a deliberately bad sector.**
-Right after the title banner it reads **Track 13 / Sector 9** and *requires*
+**2. The loaded Pascal program checks for a deliberately bad sector.**
+Once `LD` hands control to the Pascal system image, right after the title
+banner it reads **Track 13 / Sector 9** and *requires*
 the drive to return **DOS error 23 (READ ERROR)** — that sector is written with
 a bad checksum on the master. A clean copy returns error 00, the check fails,
 and the machine drops into an infinite loop (banner-then-freeze).

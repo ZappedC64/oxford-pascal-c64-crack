@@ -9,8 +9,9 @@
    that hidden chain, so a copied disk boots `LD`, reads garbage, and dies.
    (`LD` also redirects the NMI vector to an `RTI` so RUN/STOP-RESTORE can't
    break the load.)
-2. **`PASCAL.SYS` (the image itself).** Right after the `OXFORD Pascal v1.0`
-   banner it issues `U1:2 0 13 9` (read **Track 13 / Sector 9**) and demands
+2. **The loaded Pascal program (the image itself).** Right after the
+   `OXFORD Pascal v1.0` banner it issues `U1:2 0 13 9` (read
+   **Track 13 / Sector 9**) and demands
    the drive return DOS error **23 = READ ERROR** — the master disk has that
    sector written with a deliberately bad checksum. A clean copy returns error
    00, the check fails, and it falls into an infinite loop (banner-then-freeze).
