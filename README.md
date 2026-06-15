@@ -72,9 +72,8 @@ src/CRACK.asm             commented source for CRACK.prg
 disasm/LD.asm             annotated disassembly of the original boot loader
 disasm/PASCAL-STARTUP.asm annotated disassembly of the Pascal startup +
                           the second-layer bad-sector check
-docs/writeup.md           the full reverse-engineering write-up
+
 docs/PROCEDURE.md         step-by-step de-protection procedure
-docs/facebook-post.txt    a short plain-text summary
 ```
 
 The canonical binary is `CRACK.prg` (it was produced by direct, byte-verified
